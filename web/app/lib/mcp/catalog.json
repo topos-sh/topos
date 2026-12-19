@@ -454,6 +454,25 @@
   },
   {
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.healthvietnam/mcp",
+    "title": "Health Vietnam",
+    "description": "Search medical guides in 8 languages, run 37 clinical calculators, and query 12,200+ Vietnam facilities.",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://healthvietnam.com/mcp"
+      }
+    ],
+    "_meta": {
+      "sh.topos/catalog": {
+        "authTier": "none",
+        "curatedBy": "Topos",
+        "lastVerified": "2026-12-19"
+      }
+    }
+  },
+  {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
     "name": "com.heroku/mcp",
     "title": "Heroku",
     "description": "Apps, pipelines and add-ons on Heroku.",
